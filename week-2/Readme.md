@@ -105,6 +105,8 @@ FROM sales_test WHERE sale_date > DATE '2025-02-28';
 -- Kontrolli tulemust
 SELECT COUNT(*) AS ridu_parast FROM sales_test;
 
+KOOND OLULISEMATEST TULEMUSTEST:
+
 <img width="908" height="470" alt="image" src="https://github.com/user-attachments/assets/f7243d65-0952-4a5c-a3bd-ecc809dd1f6d" />
 
 
